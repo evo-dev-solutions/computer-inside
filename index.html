@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ComputerInside — a processor from the inside</title>
+    <meta
+      name="description"
+      content="Explore a computer's internals: an educational 8-bit CPU with an assembler, a debugger that can rewind, and challenges. Open source."
+    />
+    <meta property="og:title" content="ComputerInside" />
+    <meta property="og:description" content="Assemble, step and rewind a tiny CPU, one instruction at a time." />
+    <meta property="og:image" content="social-card.jpg" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+    <header class="top">
+      <div>
+        <h1 data-i18n="title">ComputerInside</h1>
+        <p class="tagline" data-i18n="tagline"></p>
+      </div>
+      <button id="lang" type="button" class="lang" data-i18n="langSwitch" data-i18n-attr="aria-label:langLabel"></button>
+    </header>
+    <p class="notice" role="note" data-i18n="notice"></p>
+
+    <main id="main">
+      <section class="card" aria-labelledby="s-cpu">
+        <h2 id="s-cpu" data-i18n="stepCpu"></h2>
+        <p class="help" data-i18n="stepCpuHelp"></p>
+        <div class="machine" aria-label="machine diagram">
+          <div class="unit" id="u-cpu"><span data-i18n="unitCpu"></span><small id="cpu-state"></small></div>
+          <div class="bus" aria-hidden="true">⇄</div>
+          <div class="unit" id="u-ram"><span data-i18n="unitRam"></span><small>64 KB</small></div>
+          <div class="bus" aria-hidden="true">⇄</div>
+          <div class="unit" id="u-display"><span data-i18n="unitDisplay"></span><small>OUT</small></div>
+          <div class="unit" id="u-keyboard"><span data-i18n="unitKeyboard"></span><small>IN</small></div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="s-editor">
+        <h2 id="s-editor" data-i18n="stepEditor"></h2>
+        <p class="help" data-i18n="stepEditorHelp"></p>
+        <div class="row">
+          <label
+            ><span data-i18n="examples"></span>
+            <select id="example"></select
+          ></label>
+          <button id="load-example" type="button" data-i18n="loadExample"></button>
+        </div>
+        <textarea id="source" rows="14" spellcheck="false" aria-label="assembly source"></textarea>
+        <div class="actions">
+          <button id="assemble" type="button" class="primary" data-i18n="assemble"></button>
+          <button id="step" type="button" data-i18n="step"></button>
+          <button id="back" type="button" data-i18n="stepBack"></button>
+          <button id="run" type="button" data-i18n="run"></button>
+          <button id="reset" type="button" data-i18n="reset"></button>
+        </div>
+        <div class="row">
+          <label
+            ><span data-i18n="breakpoint"></span> <input id="bp-line" type="number" min="1" value="1" aria-describedby="bp-state"
+          /></label>
+          <button id="bp-toggle" type="button" data-i18n="breakpoint"></button>
+          <span id="bp-state" class="muted"></span>
+        </div>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+        <p id="error" class="error" role="alert"></p>
+      </section>
+
+      <section class="card" aria-labelledby="s-regs">
+        <h2 id="s-regs" data-i18n="stepRegs"></h2>
+        <div id="regs" class="regs"></div>
+        <div id="trace" class="trace" aria-live="polite"></div>
+      </section>
+
+      <section class="card" aria-labelledby="s-mem">
+        <h2 id="s-mem" data-i18n="stepMem"></h2>
+        <p class="help" data-i18n="stepMemHelp"></p>
+        <pre id="memory" class="hex" tabindex="0"></pre>
+      </section>
+
+      <section class="card" aria-labelledby="s-out">
+        <h2 id="s-out" data-i18n="stepOut"></h2>
+        <pre id="output" class="output" aria-live="polite"></pre>
+        <div class="row">
+          <label><span data-i18n="keyboardLabel"></span> <input id="key" type="text" maxlength="1" /></label>
+          <button id="key-send" type="button" data-i18n="keyboardSend"></button>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="s-chal">
+        <h2 id="s-chal" data-i18n="challenges"></h2>
+        <p class="help" data-i18n="challengesHelp"></p>
+        <div class="row">
+          <label
+            ><span data-i18n="challenges"></span>
+            <select id="challenge"></select
+          ></label>
+          <button id="check" type="button" class="primary" data-i18n="check"></button>
+        </div>
+        <p id="challenge-desc" class="muted"></p>
+        <p id="challenge-result" class="status" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <dialog id="onboard" aria-labelledby="onboard-title">
+      <h2 id="onboard-title" data-i18n="onboardTitle"></h2>
+      <p data-i18n="onboardBody"></p>
+      <form method="dialog"><button type="submit" class="primary" data-i18n="onboardClose"></button></form>
+    </dialog>
+
+    <footer class="foot">
+      <p>MIT · <a href="https://github.com/evo-dev-solutions/computer-inside">GitHub</a> · Evo Dev Solutions</p>
+    </footer>
+    <script type="module" src="assets/app.js"></script>
+  </body>
+</html>
