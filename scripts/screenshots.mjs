@@ -24,7 +24,7 @@ await new Promise((r) => server.listen(0, '127.0.0.1', r));
 const port = server.address().port;
 const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || undefined });
 const page = await browser.newPage({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 });
-await page.addInitScript(() => localStorage.setItem('computer-inside:onboarded', '1'));
+await page.addInitScript(() => globalThis.localStorage.setItem('computer-inside:onboarded', '1'));
 for (const [lang, file] of [
   ['en', 'desktop.png'],
   ['fr', 'desktop-fr.png'],
