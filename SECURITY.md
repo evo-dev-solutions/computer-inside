@@ -7,7 +7,7 @@ ComputerInside is a static page. It makes no network requests after load, stores
 ## Measures in place
 
 - All user text is written with `textContent`; no HTML is built from user input.
-- `_headers` (also `netlify.toml`) sets a Content-Security-Policy that allows scripts and styles from the same origin only and forbids objects and framing.
+- `_headers` sets a Content-Security-Policy that allows scripts and styles from the same origin only and forbids objects and framing.
 - Dependencies are build-time only (TypeScript, esbuild, Playwright, ESLint). `npm audit --omit=dev` runs in CI.
 
 ## Reporting a problem
