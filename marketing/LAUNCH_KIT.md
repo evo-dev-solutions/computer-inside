@@ -8,11 +8,11 @@ ComputerInside: write assembly for an invented 8-bit CPU, step it, rewind it and
 
 ## Short post (English)
 
-I built ComputerInside, an open-source page where you write assembly for a small invented 8-bit processor, step through each instruction, and rewind to any earlier state. Live: https://evo-dev-solutions.netlify.app/computer-inside/ Code: https://github.com/evo-dev-solutions/computer-inside
+I built ComputerInside, an open-source page where you write assembly for a small invented 8-bit processor, step through each instruction, and rewind to any earlier state. Live: https://evo-dev-solutions.github.io/computer-inside/ Code: https://github.com/evo-dev-solutions/computer-inside
 
 ## Short post (French)
 
-J'ai publié ComputerInside, une page open source où l'on écrit de l'assembleur pour un petit processeur 8 bits inventé, qu'on exécute pas à pas et qu'on peut remonter dans le temps. En ligne : https://evo-dev-solutions.netlify.app/computer-inside/ Code : https://github.com/evo-dev-solutions/computer-inside
+J'ai publié ComputerInside, une page open source où l'on écrit de l'assembleur pour un petit processeur 8 bits inventé, qu'on exécute pas à pas et qu'on peut remonter dans le temps. En ligne : https://evo-dev-solutions.github.io/computer-inside/ Code : https://github.com/evo-dev-solutions/computer-inside
 
 ## Talking points
 
