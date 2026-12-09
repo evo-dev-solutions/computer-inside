@@ -9,7 +9,7 @@
     "type": "git",
     "url": "https://github.com/evo-dev-solutions/computer-inside.git"
   },
-  "homepage": "https://evo-dev-solutions.netlify.app/computer-inside/",
+  "homepage": "https://evo-dev-solutions.github.io/computer-inside/",
   "scripts": {
     "build": "node scripts/build.mjs",
     "dev": "node scripts/build.mjs --watch",

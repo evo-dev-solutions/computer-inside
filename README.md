@@ -9,7 +9,7 @@
 
 > EVO-8 is a teaching machine, not a real chip. It has four 8-bit registers, a 16-bit program counter and stack pointer, three flags and 64 KB of RAM.
 
-Live demo: <https://evo-dev-solutions.netlify.app/computer-inside/> (English by default, French via the **FR** button or `?lang=fr`).
+Live demo: <https://evo-dev-solutions.github.io/computer-inside/> (English by default, French via the **FR** button or `?lang=fr`).
 
 ![ComputerInside in English](docs/screenshots/desktop.png)
 
